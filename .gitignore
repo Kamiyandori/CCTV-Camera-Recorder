@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Carpeta de Grabaciones locales (30 dias)
+grabaciones/
+
+# Archivos de ejecucion local
+log_incidencias.txt
+camaras.json
+*.avi
+*.mp4
+
+# PyInstaller
+build/
+dist/
+*.spec
